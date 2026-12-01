@@ -6,6 +6,10 @@
 
 <p align="center">
   Discover, organize, track and manage your anime and manga collection in one place.
+  <br /><br />
+  <a href="https://othaku-lib.vercel.app/">
+    🌐 Visit Othaku Library
+  </a>
 </p>
 
 ---
